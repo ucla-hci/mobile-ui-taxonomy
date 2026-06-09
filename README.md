@@ -90,4 +90,4 @@ Taxonomy coverage reflects UX research principles:
 
 ## License
 
-MIT License (if applicable, or specify license text here).
+MIT License
